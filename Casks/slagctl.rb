@@ -9,25 +9,25 @@ cask "slagctl" do
     end
   end
 
-  version "0.7.0"
+  version "0.7.1"
 
   on_macos do
     on_arm do
-      sha256 "6c96029314b6b888d5895e23c8dc8ac8ef8f502aa3b76db4d51771f024f5067a"
+      sha256 "d183ef6ce8781ba8003472d2b55ef0d39f6d1bee1a580fbf1f5f421a87653f68"
       url "https://github.com/bluesky-social/slagworks/releases/download/v#{version}/slagctl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "19ceee64e21dcbeec9fa7fcdc48b9cf733249e4f2ec85ebc4bc5fd16a8129c5e"
+      sha256 "d57537302a644c2cc40361febb08adfba84e2645ba7dba8400aa0ccd99ecd99e"
       url "https://github.com/bluesky-social/slagworks/releases/download/v#{version}/slagctl_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a29221cd8285825bc850c9b0adb8bf74becbc3452c0c242360a78f064be35ad0"
+      sha256 "253835cd1cc06cd6bacf290e8a02addf929804ddd73ce28dc7c96df26c1ea4e3"
       url "https://github.com/bluesky-social/slagworks/releases/download/v#{version}/slagctl_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "344902543de17d4a5a8b8b3fc82e928c591e1a937eff20d892cc213f99d4263a"
+      sha256 "144c7cc5f99d5d0d434dbe43499c2ac65408e443f4f384ab99f77d0c23c95fc3"
       url "https://github.com/bluesky-social/slagworks/releases/download/v#{version}/slagctl_#{version}_linux_amd64.tar.gz"
     end
   end
