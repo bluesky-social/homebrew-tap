@@ -49,28 +49,28 @@ cask "roast" do
     end
   end
 
-  version "1.5.19"
+  version "1.5.20"
 
   on_macos do
     on_arm do
-      sha256 "fbc2a23331cb51e1c14767b65e826529583f403dc6243e6e89cbc8fed15458f1"
+      sha256 "5e01bc0217bcd9b4a20489224c90d97ddeffcc1fefce7b7ed5a918736b4fd294"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_darwin_arm64.tar.gz",
         using: GhReleaseStrategy
     end
     on_intel do
-      sha256 "ed83492dddcefdc14ecb580ec611ec9a1fdfb66b7e6d20daa8096237e56c4433"
+      sha256 "6108b27020c6bbec07c3d32a92914346c412931421752fdf45c56f3f18302a72"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_darwin_amd64.tar.gz",
         using: GhReleaseStrategy
     end
   end
   on_linux do
     on_arm do
-      sha256 "8291d11932efdae8d93904593ad0431a061dfccf5f6b86ea6c25e9d95d743f37"
+      sha256 "197a3c7cf885c10d1ef422bf40b0aa77a86eeb2a5d583d224266e2224ba0fa52"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_linux_arm64.tar.gz",
         using: GhReleaseStrategy
     end
     on_intel do
-      sha256 "5236ba76d5c0293e18554c6ada2269a99a10f56c7cef0e798e35d4b70f23f990"
+      sha256 "1f13af499a8d60cf3938df90e48657e206307bff5a1bd1098918533f2c185a27"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_linux_amd64.tar.gz",
         using: GhReleaseStrategy
     end
