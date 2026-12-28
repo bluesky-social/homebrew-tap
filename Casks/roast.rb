@@ -49,28 +49,28 @@ cask "roast" do
     end
   end
 
-  version "1.5.24"
+  version "1.5.25"
 
   on_macos do
     on_arm do
-      sha256 "fa9e48ac186de5aa2736e7a60e3e81543ca991cab3ec62045979f18a725b5b17"
+      sha256 "743f93f6dccf3516cdbc1d5bea232c6c069eae7666b678faeb87336202ace2e1"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_darwin_arm64.tar.gz",
         using: GhReleaseStrategy
     end
     on_intel do
-      sha256 "9656d3bf75b810f1e1706c1587baa145b071efe1004f77515b773d682ccf3a71"
+      sha256 "eff9e4d9b54829bc48b9c3cf5207cf6010ee2c76a52f1aa4e269bd93d20f73a5"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_darwin_amd64.tar.gz",
         using: GhReleaseStrategy
     end
   end
   on_linux do
     on_arm do
-      sha256 "59498ef41f2ca3753c2c91c7832fe3bfe90c94231aef4346ce0b565e4529bb4b"
+      sha256 "620aa30b36d0f638afd4ea9c4ba94c5f4c7e40fd9b7cf64f3ef3deeaf1b017e8"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_linux_arm64.tar.gz",
         using: GhReleaseStrategy
     end
     on_intel do
-      sha256 "b7d7ee50ac6fe4a917e7ed946982767c97deb0b8350387e8270f65e17e389c01"
+      sha256 "15e4fd5306c23e937e33f274729050dcc7498a23d711b0e972b00cac996836a5"
       url "https://github.com/bluesky-social/roast/releases/download/v#{version}/roast_#{version}_linux_amd64.tar.gz",
         using: GhReleaseStrategy
     end
@@ -88,7 +88,7 @@ cask "roast" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Configure inference following the README, or use a trusted configuration URL:
       roast config init --from <trusted-configuration-url>
     Then check your setup and install the bundled Agent Skill:
