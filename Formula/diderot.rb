@@ -10,23 +10,23 @@ class Diderot < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.2/diderot_1.2.2_darwin_arm64.tar.gz"
-      sha256 "e5774fe5ce42963bce23ee3b64551cc929274f3ebee0f66730073f7581c5c9c0"
+      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.3/diderot_1.2.3_darwin_arm64.tar.gz"
+      sha256 "329a7209dbabbe1ade059ec8019de78a6f19715649f87ec0a20525bd26cb2860"
     end
     on_intel do
-      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.2/diderot_1.2.2_darwin_amd64.tar.gz"
-      sha256 "feabaa6bb50f9457ba39f603b388d466fe6eafa495c1132b92fee56dd7641372"
+      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.3/diderot_1.2.3_darwin_amd64.tar.gz"
+      sha256 "430337990dd341f1ba0ff7633fdd3ea445412f2981cbe533fe0ec41934fdc4c4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.2/diderot_1.2.2_linux_arm64.tar.gz"
-      sha256 "41a9554ecb61249579def7635645ef9d28b60718ba2d2d1bf5e27f2aac824947"
+      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.3/diderot_1.2.3_linux_arm64.tar.gz"
+      sha256 "eb82d069cff3da09779391d6b39bc18f6bbd8f6f3a0aeb25e6467005d170284b"
     end
     on_intel do
-      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.2/diderot_1.2.2_linux_amd64.tar.gz"
-      sha256 "650d50e55dac2a10f5555e49c224d6caa19fa5c49d1c609132dc320109a965cb"
+      url "https://github.com/bluesky-social/diderot/releases/download/v1.2.3/diderot_1.2.3_linux_amd64.tar.gz"
+      sha256 "b6ceb94d2fbfc9fe8e4e6ae26ab8cfde161bbda1478f7136634b7a7ee1042c57"
     end
   end
 
